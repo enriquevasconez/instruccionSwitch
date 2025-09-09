@@ -1,0 +1,14 @@
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\bin\Debug\net8.0\instruccionSwitch.exe
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\bin\Debug\net8.0\instruccionSwitch.deps.json
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\bin\Debug\net8.0\instruccionSwitch.runtimeconfig.json
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\bin\Debug\net8.0\instruccionSwitch.dll
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\bin\Debug\net8.0\instruccionSwitch.pdb
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\obj\Debug\net8.0\instruccionSwitch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\obj\Debug\net8.0\instruccionSwitch.AssemblyInfoInputs.cache
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\obj\Debug\net8.0\instruccionSwitch.AssemblyInfo.cs
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\obj\Debug\net8.0\instruccionSwitch.csproj.CoreCompileInputs.cache
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\obj\Debug\net8.0\instruccionSwitch.dll
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\obj\Debug\net8.0\refint\instruccionSwitch.dll
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\obj\Debug\net8.0\instruccionSwitch.pdb
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\obj\Debug\net8.0\instruccionSwitch.genruntimeconfig.cache
+C:\Users\Enrique\OneDrive\Documents\Programación\instruccionSwitch\instruccionSwitch\obj\Debug\net8.0\ref\instruccionSwitch.dll
